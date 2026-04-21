@@ -1,0 +1,42 @@
+[
+    {
+      "documento": "100001",
+      "Factura": "001",
+      "cliente": "Juan Pérez",
+      "fecha": "2025-05-28",
+      "Valor": 25000,
+      "descripcion": "Laptop"
+    },
+    {
+      "documento": "100002",
+      "Factura": "002",
+      "cliente": "María Gómez",
+      "fecha": "2025-05-29",
+      "Valor": 15000,
+      "descripcion": "Teclado"
+    },
+    {
+      "documento": "100003",
+      "Factura": "003",
+      "cliente": "Carlos Rodríguez",
+      "fecha": "2025-05-30",
+      "Valor": 40000,
+      "descripcion": "Monitor"
+    },
+    {
+      "documento": "100004",
+      "Factura": "004",
+      "cliente": "Laura Martínez",
+      "fecha": "2025-05-31",
+      "Valor": 8000,
+      "descripcion": "Mouse"
+    },
+    {
+      "documento": "100005",
+      "Factura": "005",
+      "cliente": "Andrés López",
+      "fecha": "2025-06-01",
+      "Valor": 60000,
+      "descripcion": "Impresora"
+    }
+  ]
